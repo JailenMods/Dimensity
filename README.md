@@ -14,7 +14,7 @@ Lanzador nativo y *runtime* personalizado con interfaz moderna en español, nave
 4. La primera vez, pulsa **Seleccionar carpeta** y elige la carpeta de tu juego (la que contiene `game_scarlett_master.exe`).
 5. Ajusta tus opciones o elige un perfil rápido y pulsa **Jugar**.
 
-*(No requiere instalar Rust ni Node.js; usa Microsoft Edge WebView2, incluido en Windows 11 y Windows 10 actualizado. Los archivos internos `bin\hustler.exe` y `bin\hustler_game.dll` mantienen su nombre para conservar el perfil del driver NVIDIA y evitar recompilar la caché de shaders.)*
+*(No requiere instalar Rust ni Node.js; usa Microsoft Edge WebView2, incluido en Windows 11 y Windows 10 actualizado.)*
 
 ---
 
@@ -46,9 +46,15 @@ Consulta el detalle técnico en [CHANGELOG.md](CHANGELOG.md).
 
 **Requisitos:** Windows 10/11 (x64 con AVX2), [Rust](https://rustup.rs/) (versión en `rust-toolchain.toml`) y *Visual Studio Build Tools* (C++).
 
-1. Coloca los archivos base en `bin/` (ver `bin/README.md`).
-2. Ejecuta **`BUILD.cmd`**.
-3. Al finalizar, encontrarás la DLL compilada en `bin\hustler_game.dll`.
+Sistema operativo: Windows 10 (actualizado) o Windows 11 de 64 bits con `Microsoft Edge WebView2` (incluido por defecto en Windows 11).
+
+Procesador: CPU `x64` con soporte AVX2 (Intel 4.ª generación, AMD Ryzen o superior).
+
+Tarjeta gráfica: GPU compatible con `DirectX 12 Ultimate` (Shader Model 6.6, Mesh Shaders y Raytracing; se recomiendan 8 GB de VRAM o más para 1080p).
+
+Librerías: `Visual C++ Redistributable 2015–2022 (x64)`. No hace falta instalar Rust ni Node.js.
+
+Archivos del juego: tu propia copia (d137).
 
 ---
 
