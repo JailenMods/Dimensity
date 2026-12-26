@@ -35,7 +35,6 @@ Consulta el detalle técnico en [CHANGELOG.md](CHANGELOG.md).
 | :--- | :--- |
 | `F10` | Abrir / cerrar el centro de control |
 | `F9` | Cambiar estilo del monitor de rendimiento |
-| Ratón / Rueda | Navegar, hacer clic y desplazar listas |
 | `Espacio` / `X` (mando) | Guardar cambios pendientes |
 | `Tab` / `L1`·`R1` | Cambiar de sección |
 | `Esc` / `B` (mando) | Cerrar menú sin guardar cambios pendientes |
