@@ -1,0 +1,33 @@
+# Compilación de Rust
+/target/
+**/*.rs.bk
+*.pdb
+
+# Datos locales y privados (NO subir a Git)
+game-dir.txt
+/logs/
+*.log
+*.dmp
+.env
+.env.*
+_backups_*/
+_export_*/
+*.bak
+*.prev
+*.tmp
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Binarios pesados, librerías de terceros y mods locales en bin/
+/bin/*
+!/bin/README.md
+
+# Salidas empaquetadas y reportes
+*.zip
+*.7z
+*.rar
+/Dimensity-Source/
+/Dimensity-Release/
+auditoria_*.txt
