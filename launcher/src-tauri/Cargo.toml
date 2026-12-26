@@ -1,6 +1,6 @@
 [package]
 name = "dimensity"
-version = "1.0.0"
+version = "0.4.0"
 description = "Dimensity Launcher"
 authors = ["Dimensity"]
 license = "GPL-3.0-or-later"

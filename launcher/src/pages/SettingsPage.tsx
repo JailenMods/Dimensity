@@ -60,7 +60,7 @@ export function SettingsPage({
       <div className="card" style={{ fontSize: 12, color: "var(--text-dim)", lineHeight: 1.6 }}>
         <div className="card-title">{lang === "es" ? "Licencia y créditos" : "License & Credits"}</div>
         <p>
-          <b>Dimensity Launcher v1.0.0</b> — GPL-3.0-or-later. Basado en <b>Hustler</b> (d137). Consulta <code>LICENSE</code> y <code>NOTICE.md</code> para la atribución completa.
+          <b>Dimensity Launcher v0.4.0</b> — GPL-3.0-or-later. Basado en <b>Hustler</b> (d137). Consulta <code>LICENSE</code> y <code>NOTICE.md</code> para la atribución completa.
           No incluye archivos del juego ni funciones para desbloquear contenido de pago.
         </p>
       </div>
