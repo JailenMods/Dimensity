@@ -2,7 +2,7 @@
 
 *Runtime* personalizado con interfaz moderna en español, navegación completa con ratón, cambios por lote y control avanzado de mando/DualSense dentro del juego.
 
-> **Aviso:** Este repositorio **no incluye archivos del juego**, claves ni contenido privativo. Debes aportar tu propia copia y los archivos base indicados en `bin/README.md`.
+> **Aviso:** Este paquete **no incluye archivos del juego**, claves ni contenido privativo. Debes aportar tu propia copia del juego y seleccionarla al iniciar por primera vez.
 
 ---
 
@@ -19,6 +19,18 @@ Consulta el detalle técnico en [CHANGELOG.md](CHANGELOG.md).
 
 ---
 
+## Instalación y uso (todo en uno)
+
+1. Descarga **`Dimensity-v0.4-win64-avx2.zip`** desde la sección **[Releases](https://github.com/JailenMods/Dimensity/releases)**.
+2. Extráelo en una ruta corta sin espacios (por ejemplo `C:\Dimensity`).
+3. Haz doble clic en **`Dimensity.cmd`** (o `START.cmd`).
+4. Si es tu primera vez, selecciona la carpeta con los archivos del juego cuando se solicite.
+5. Dentro del juego, pulsa **`F10`** para elegir tu perfil y ajustar tus opciones.
+
+*(Los ejecutables internos `bin\hustler.exe` y `bin\hustler_game.dll` mantienen su nombre para conservar el perfil del driver NVIDIA y evitar recompilar la caché de shaders.)*
+
+---
+
 ## Controles rápidos
 
 | Tecla / Botón | Acción |
@@ -32,28 +44,12 @@ Consulta el detalle técnico en [CHANGELOG.md](CHANGELOG.md).
 
 ---
 
-## Instalación
-
-### Opción A — Solo actualización de DLL (recomendada)
-1. Ten lista una instalación base compatible (`d137`).
-2. Descarga `Dimensity-v0.4-dll-only.zip` desde **Releases** y copia `bin\hustler_game.dll` (haciendo copia previa de la anterior).
-3. Inicia con `START.cmd` y pulsa `F10`.
-
-### Opción B — Paquete portable completo
-1. Descarga `Dimensity-v0.4-win64-avx2.zip` desde **Releases** y extráelo en una ruta corta sin espacios (ej. `C:\Dimensity`).
-2. Ejecuta `START.cmd` y selecciona la carpeta con los archivos del juego cuando se solicite.
-3. Pulsa `F10` para elegir tu perfil.
-
-*(Los ejecutables internos `bin\hustler.exe` y `bin\hustler_game.dll` mantienen su nombre para conservar el perfil del driver NVIDIA y evitar recompilar la caché de shaders.)*
-
----
-
 ## Compilar desde el código fuente
 
 **Requisitos:** Windows 10/11 (x64 con AVX2), [Rust](https://rustup.rs/) (la versión exacta la define `rust-toolchain.toml`) y *Visual Studio Build Tools* (C++).
 
 1. Coloca los archivos base en `bin/` (ver `bin/README.md`).
-2. Ejecuta `BUILD.cmd`.
+2. Ejecuta **`BUILD.cmd`**.
 3. Al finalizar, encontrarás la DLL compilada en `bin\hustler_game.dll`.
 
 ---
