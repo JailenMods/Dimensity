@@ -4,12 +4,12 @@ setlocal
 for /f "delims==" %%v in ('set LARP_ 2^>nul') do set "%%v="
 set "HERE=%~dp0"
 if not exist "%HERE%game-dir.txt" (
-  echo Start MAKE.cmd first.
+  echo Ejecuta Dimensity.cmd primero.
   pause
   exit /b 1
 )
 if not exist "%HERE%bin\render.pack" (
-  echo bin\render.pack is missing, see README.md.
+  echo Falta bin\render.pack. Revisa README.md.
   pause
   exit /b 1
 )
@@ -26,8 +26,8 @@ rem game-derived data must stay outside the source tree (.larp-root)
 if not exist "%LARP_DATA_DIR%" mkdir "%LARP_DATA_DIR%"
 if not exist "%LARP_CACHE_DIR%" mkdir "%LARP_CACHE_DIR%"
 if not exist "%HERE%logs" mkdir "%HERE%logs"
-echo The first start prepares about 100,000 graphics programs. That can take a while.
+echo El primer inicio prepara unos 100,000 shaders. Puede tardar unos minutos.
 cd /d "%HERE%"
 "%HERE%bin\hustler.exe" -skipToIIS > "%HERE%logs\play.log" 2>&1
-echo The game ended with code %errorlevel%
+echo El juego termino con codigo %errorlevel%
 pause
