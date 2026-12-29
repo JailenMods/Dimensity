@@ -1,4 +1,4 @@
-# Dimensity (v0.4.0)
+# Dimensity (v0.4.0) - Discontinued
 
 Lanzador nativo y *runtime* personalizado con interfaz moderna en español, navegación completa con ratón, cambios por lote y control avanzado de mando/DualSense dentro del juego.
 
