@@ -5,6 +5,11 @@ Lanzador nativo y *runtime* personalizado con interfaz moderna en español, nave
 > **Aviso:** Este paquete **no incluye archivos del juego**, claves ni contenido privativo. Debes aportar tu propia copia y seleccionarla la primera vez desde **Dimensity.exe**.
 
 ---
+<a href="https://ko-fi.com/J7H12DIWX6" target="_blank"><img height="36" src="https://storage.ko-fi.com/cdn/kofi6.png?v=6" alt="Buy me a coffee on Ko-fi" /></a>
+
+☕ [**Buy me a coffee**](https://ko-fi.com/jailenm)
+
+---
 
 ## Instalación y uso (solo 1 clic)
 
